@@ -1,0 +1,8 @@
+/* p{color: red;
+   font-size: 16px;} */
+
+
+   div{box-sizing: border-box; padding: 10px;border: 1px solid black;
+   height: 1000px;width: 1000px;
+   background-color: yellow;
+   color: blue;}
